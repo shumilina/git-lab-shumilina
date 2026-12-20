@@ -23,8 +23,9 @@
 
 ## Пройденные курсы
 
-*(раздел заполним, когда добавим сертификаты)*
+- [Сертификат Stepik: Основы Git и GitHub](certificates/stepik-certificates1.pdf)
 
 ## Страница проекта
 
-*(ссылка на GitHub Pages появится после публикации)*
+Страница проекта доступна на GitHub Pages:
+https://shumilina.github.io/git-lab-shumilina/
