@@ -1,0 +1,13 @@
+
+# Лабораторная 3: Проверка палиндрома
+
+def is_palindrome(s):
+    s = s.lower().replace(" ", "")
+    return s == s[::-1]
+
+if __name__ == "__main__":
+    word = input("Введите слово или фразу: ")
+    if is_palindrome(word):
+        print("Это палиндром")
+    else:
+        print("Это не палиндром")
