@@ -24,6 +24,7 @@
 ## Пройденные курсы
 
 - [Сертификат Stepik: Основы Git и GitHub](certificates/stepik-certificates1.pdf)
+- [Сертификат Stepik: Система контроля версий. Git/Gitlab](certificates/stepik-certificates2.pdf)
 
 ## Страница проекта
 
